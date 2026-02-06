@@ -1,0 +1,19 @@
+.navbar-heading{
+  cursor: pointer;
+}
+.watchlist-text{
+  padding: 8px;
+  width: 50%;
+  border-radius: 10px;
+  background-color: #c5ccd3;
+}
+.custom-width{
+  width: 30%;
+  display: flex;
+  justify-content: end;
+}
+.movie-image {
+  width: 100%;
+  height: 200px; 
+  object-fit: cover; 
+}
